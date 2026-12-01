@@ -4,6 +4,16 @@ const path = require("path");
 const app = express();
 const port = 3000;
 
+const PORT = process.env.PORT || 3000;
+
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Serveur démarré sur http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
+
 app.use(express.json());
 
 // Since server.js is inside js/, ".." points back to Gestion_patient_CHU_2

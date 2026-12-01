@@ -1,7 +1,14 @@
 # gestion-patient-CHU
 
-JS's CRUD
+PATIENT MANAGEMENT DEMO
 
-Nouvel repo
+------------------------------
+
+SHORTCUTS:
+
+- ctrl + Z = Display all(Afficher tout)
+- ctrl + F = Filter(Filtrer)
+
+------------------------------
 
 http://localhost:3000
