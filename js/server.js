@@ -6,12 +6,6 @@ const port = 3000;
 
 const PORT = process.env.PORT || 3000;
 
-if (require.main === module) {
-  app.listen(PORT, () => {
-    console.log(`Serveur démarré sur http://localhost:${PORT}`);
-  });
-}
-
 app.use(express.json());
 
 // Since server.js is inside js/, ".." points back to Gestion_patient_CHU_2
@@ -238,8 +232,10 @@ app.get("/api/patients/stats", (req, res) => {
   });
 });
 
-app.listen(port, () => {
-  console.log(`Serveur démarré sur http://localhost:${port}`);
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Serveur démarré sur http://localhost:${PORT}`);
+  });
+}
 
 module.exports = app;

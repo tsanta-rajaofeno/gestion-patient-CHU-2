@@ -1,15 +1,3 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "js/server.js",
-      "use": "@vercel/node"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/js/server.js"
-    }
-  ]
+  "rewrites": [{ "source": "/(.*)", "destination": "/js/server.js" }]
 }
