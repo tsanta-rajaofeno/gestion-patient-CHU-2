@@ -12,8 +12,6 @@ if (require.main === module) {
   });
 }
 
-module.exports = app;
-
 app.use(express.json());
 
 // Since server.js is inside js/, ".." points back to Gestion_patient_CHU_2
@@ -243,3 +241,5 @@ app.get("/api/patients/stats", (req, res) => {
 app.listen(port, () => {
   console.log(`Serveur démarré sur http://localhost:${port}`);
 });
+
+module.exports = app;
