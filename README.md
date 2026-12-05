@@ -11,4 +11,6 @@ SHORTCUTS:
 
 ------------------------------
 
-http://localhost:3000
+Please note that it takes roughly 50–60 seconds to wake up.
+
+
