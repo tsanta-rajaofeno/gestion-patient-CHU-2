@@ -11,6 +11,8 @@ SHORTCUTS:
 
 ------------------------------
 
-Please note that it takes roughly 50–60 seconds to wake up.
+The demo is hosted on a free server and may take ~50 seconds on the first load if it was asleep.
+
+https://gestion-patient-chu.onrender.com/
 
 
